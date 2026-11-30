@@ -1,6 +1,7 @@
 import { Navigate, Outlet, Route, Routes } from "react-router-dom";
 import { Show, SignIn, SignUp, useAuth } from "@clerk/react";
 import { Toaster } from "@/components/ui/sonner";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import ClerkAuthProvider from "@/components/auth/ClerkAuthProvider";
 import AppLayout from "@/components/layout/AppLayout";
 import { setTokenGetter } from "@/lib/api";
@@ -59,6 +60,7 @@ export default function App() {
         </Routes>
       </ClerkAuthProvider>
       <Toaster richColors />
+      <SpeedInsights />
     </>
   );
 }
