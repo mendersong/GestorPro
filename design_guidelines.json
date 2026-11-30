@@ -1,0 +1,286 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "app_identity": {
+    "name": "EletroCivil Gestor Pro",
+    "tagline": "Gestão Integrada de Obras, Elétrica e Finanças para Campo e Escritório",
+    "locale": "pt-BR",
+    "currency": "BRL (R$)",
+    "date_format": "DD/MM/YYYY",
+    "time_format": "24h (HH:mm)",
+    "archetype": "The Performance Pro + Tactical Craftsmanship (Engineering Slate, Safety Amber & Industrial Emerald)"
+  },
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#0D1117",
+        "on_bg": "#F0F6FC",
+        "on_bg_muted": "#8B949E",
+        "roles": {
+          "link": "#58A6FF",
+          "error": "#F85149",
+          "success": "#3FB950",
+          "warning": "#D29922",
+          "electrical": "#F1C40F",
+          "civil": "#E67E22"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#161B22",
+        "on_bg": "#F0F6FC",
+        "on_bg_muted": "#8B949E",
+        "roles": {
+          "border": "#30363D",
+          "border_highlight": "#FF9F1C",
+          "active_tab": "#FF9F1C"
+        }
+      },
+      {
+        "name": "card_subtle",
+        "kind": "solid",
+        "bg": "#21262D",
+        "on_bg": "#F0F6FC",
+        "on_bg_muted": "#9CA3AF"
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#F0F6FC",
+        "on_bg": "#0D1117",
+        "on_bg_muted": "#4B5563"
+      },
+      {
+        "name": "hero",
+        "kind": "image",
+        "contrast_against": "#0A0D12",
+        "guarantee": "scrim: linear-gradient(180deg, rgba(13,17,23,0.88) 0%, rgba(13,17,23,0.96) 100%)",
+        "on_bg": "#F0F6FC",
+        "on_bg_muted": "#C9D1D9",
+        "roles": {
+          "link": "#58A6FF",
+          "error": "#F85149",
+          "success": "#3FB950"
+        }
+      },
+      {
+        "name": "mobile_bottom_bar",
+        "kind": "glass",
+        "contrast_against": "#12171F",
+        "guarantee": "backdrop-blur-xl bg-[#161B22]/90 border-t border-[#30363D]",
+        "on_bg": "#F0F6FC",
+        "on_bg_muted": "#8B949E",
+        "roles": {
+          "active_icon": "#FF9F1C"
+        }
+      },
+      {
+        "name": "badge_civil",
+        "kind": "solid",
+        "bg": "#431E05",
+        "on_bg": "#FFB380",
+        "on_bg_muted": "#E08343"
+      },
+      {
+        "name": "badge_eletrica",
+        "kind": "solid",
+        "bg": "#3A2E00",
+        "on_bg": "#FFE66D",
+        "on_bg_muted": "#D4B106"
+      },
+      {
+        "name": "badge_success",
+        "kind": "solid",
+        "bg": "#0D3315",
+        "on_bg": "#7EE787",
+        "on_bg_muted": "#3FB950"
+      },
+      {
+        "name": "badge_danger",
+        "kind": "solid",
+        "bg": "#3C1014",
+        "on_bg": "#FFA198",
+        "on_bg_muted": "#F85149"
+      },
+      {
+        "name": "badge_warning",
+        "kind": "solid",
+        "bg": "#3B2B00",
+        "on_bg": "#F9E154",
+        "on_bg_muted": "#D29922"
+      }
+    ],
+    "accent": "#FF9F1C",
+    "on_accent": "#000000",
+    "secondary_accent": "#10B981",
+    "on_secondary_accent": "#000000"
+  },
+  "typography": {
+    "font_family_heading": "Outfit, sans-serif",
+    "font_family_body": "Plus Jakarta Sans, sans-serif",
+    "font_family_mono": "JetBrains Mono, monospace",
+    "font_import_statements": [
+      "@import \"@fontsource-variable/outfit\";",
+      "@import \"@fontsource-variable/plus-jakarta-sans\";",
+      "@import \"@fontsource-variable/jetbrains-mono\";"
+    ],
+    "scale_px": {
+      "display": 52,
+      "h1": 38,
+      "h2": 28,
+      "h3": 22,
+      "h4": 18,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "headings": "font-heading font-bold tracking-tight text-slate-100",
+      "currency_kpi": "font-mono font-black tracking-tight",
+      "labels": "font-sans uppercase text-xs font-semibold tracking-wider text-slate-400",
+      "body": "font-sans leading-relaxed text-slate-200"
+    }
+  },
+  "entry_surfaces": {
+    "/": "Command center split layout — high-density KPI metrics & quick-action triggers top, dual-pane interactive Brazilian service calendar & job profit radar below",
+    "/login": "Branded split login — industrial blueprint & project stats left, direct clerk/password login card right",
+    "/obras": "Asymmetric execution board — active site filters (Civil/Elétrica) top, photo-rich stage cards and one-tap cost margin breakdown",
+    "/orcamentos": "Interactive quotation builder — line item calculator, discount & BRL margin simulator, one-tap PDF proposal preview",
+    "/estoque": "Tactical inventory monitor — stock level gauge with shortage warnings, quick barcode/manual entrada & job allocation",
+    "/gastos": "Field-ready fast expense log — bottom sheet modal with category chips, camera receipt capture, and instant obra assignment",
+    "/financas": "Financial ledger — contas a pagar/receber cashflow timeline, tithe (dízimo) calculation toggle (10% on gross/net basis)",
+    "/clientes": "Client relationship directory — 1-5 star quality rating, WhatsApp direct link, quote history and active job count"
+  },
+  "layout_and_navigation": {
+    "mobile_first_design": {
+      "bottom_navigation_bar": {
+        "visible_on": "md:hidden",
+        "fixed_bottom": true,
+        "items": [
+          { "label": "Início", "path": "/", "icon": "LayoutDashboard" },
+          { "label": "Obras", "path": "/obras", "icon": "HardHat" },
+          { "label": "Ação Rápida", "action": "open_quick_action_modal", "icon": "Plus", "is_fab": true },
+          { "label": "Orçamentos", "path": "/orcamentos", "icon": "FileText" },
+          { "label": "Mais", "path": "/menu", "icon": "Menu" }
+        ]
+      },
+      "floating_quick_action_button": {
+        "label": "+ Gasto Rápido / Foto",
+        "position": "fixed bottom-20 right-4 z-40 md:bottom-8 md:right-8",
+        "style": "bg-[#FF9F1C] hover:bg-[#FFAF38] text-black font-bold shadow-xl rounded-full px-5 py-3.5 flex items-center gap-2 touch-manipulation active:scale-95"
+      },
+      "minimum_tap_target": "min-h-[48px] min-w-[48px] p-3 text-base"
+    },
+    "desktop_navigation": {
+      "sidebar": "fixed left-0 top-0 bottom-0 w-64 bg-[#161B22] border-r border-[#30363D] p-5 hidden md:flex flex-col justify-between z-30",
+      "main_content_offset": "md:pl-64 pb-24 md:pb-10"
+    }
+  },
+  "motion": {
+    "library": "motion/react",
+    "spring_transition": {
+      "type": "spring",
+      "stiffness": 300,
+      "damping": 30
+    },
+    "micro_interactions": {
+      "button_press": "active:scale-95 transition-transform duration-100",
+      "card_hover": "hover:border-[#FF9F1C]/50 hover:shadow-lg transition-all duration-200",
+      "badge_glow": "animate-pulse"
+    },
+    "offline_sync_feedback": {
+      "banner": "fixed top-3 left-1/2 -translate-x-1/2 z-50 bg-[#21262D] border border-[#30363D] px-4 py-2 rounded-full flex items-center gap-2 shadow-2xl text-xs",
+      "states": ["Sincronizado", "Salvando no aparelho...", "2 itens aguardando conexão"]
+    }
+  },
+  "accessibility": {
+    "wcag_level": "WCAG AA (APCA calibrated)",
+    "contrast_enforcement": "All text tokens exceed 4.5:1 on their target surface; active icons at 3.0:1 minimum",
+    "color_blind_safe": "Distinct shape glyphs (Triangle for Civil, Lightning for Elétrica, Check for Concluído) accompanying color badges",
+    "test_attributes": "All inputs, buttons, filter chips, and metric cards MUST have data-testid in kebab-case (e.g. data-testid='quick-expense-submit-btn')"
+  },
+  "image_urls": [
+    {
+      "category": "civil_construction_hero",
+      "description": "Engenheiros e operários em obra civil de médio/grande porte",
+      "image_url": "https://images.unsplash.com/photo-1489515229412-1f3a8f08dc34?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHw0fHxjb25zdHJ1Y3Rpb24lMjB3b3JrZXIlMjBzaXRlJTIwYnJhemlsfGVufDB8fHx8MTc5NjAxNDA2NXww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "electrical_panel_execution",
+      "description": "Eletricista técnico realizando montagem e medição de quadro elétrico",
+      "image_url": "https://images.unsplash.com/photo-1758101755915-462eddc23f57?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxlbGVjdHJpY2lhbiUyMHdvcmtpbmclMjBwYW5lbCUyMHRvb2xzfGVufDB8fHx8MTc5NjAxNDA2NXww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "electrical_wiring_work",
+      "description": "Técnico eletricista com EPI em instalação de fiação e quadros de disjuntores",
+      "image_url": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwyfHxlbGVjdHJpY2lhbiUyMHdvcmtpbmclMjBwYW5lbCUyMHRvb2xzfGVufDB8fHx8MTc5NjAxNDA2NXww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "modern_architectural_project",
+      "description": "Fachada moderna e acabamento de engenharia para cartão de proposta e portfólio",
+      "image_url": "https://images.unsplash.com/photo-1487958449943-2429e8be8625?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmFsJTIwY29uc3RydWN0aW9uJTIwYnVpbGRpbmd8ZW58MHx8fHwxNzk2MDE0MDY1fDA&ixlib=rb-4.1.0&q=85"
+    }
+  ],
+  "component_structure": {
+    "shell_and_layout": [
+      {
+        "path": "/app/frontend/src/components/layout/AppLayout.tsx",
+        "description": "Responsive container with Desktop Sidebar, Mobile Top Bar with status & Sync pill, and Mobile Bottom Navigation"
+      },
+      {
+        "path": "/app/frontend/src/components/layout/MobileBottomNav.tsx",
+        "description": "Sticky bottom bar with high-contrast icon badges and thumb-accessible triggers"
+      },
+      {
+        "path": "/app/frontend/src/components/modals/QuickExpenseModal.tsx",
+        "description": "Mobile one-handed bottom sheet: instant category chips (Alimentação, Combustível, Material Urgente, Pedágio, Outros), quick amount keypad/input, camera snap simulation, and active job picker"
+      },
+      {
+        "path": "/app/frontend/src/components/modals/QuickPhotoModal.tsx",
+        "description": "Field camera upload modal with Stage selector (Antes, Durante, Depois, Material, Ocorrência) and automatic GPS/timestamp stamp"
+      }
+    ],
+    "module_views": [
+      {
+        "path": "/app/frontend/src/pages/Dashboard.tsx",
+        "description": "KPI cards with BRL currency formatting, Receitas vs Despesas monthly chart, Dízimo summary (when enabled), Overdue bills alert, Recent site photos carousel, and Embedded Calendar"
+      },
+      {
+        "path": "/app/frontend/src/pages/ObrasList.tsx",
+        "description": "Filterable grid of active jobs (Civil vs Elétrica, Status badges), team allocation, budget vs actual progress bar"
+      },
+      {
+        "path": "/app/frontend/src/pages/ObraDetail.tsx",
+        "description": "Tabs: Resumo & Cronograma, Materiais Alocados, Galeria de Fotos por Etapa, Custos & Margem Real"
+      },
+      {
+        "path": "/app/frontend/src/pages/Orcamentos.tsx",
+        "description": "Interactive quote generator: client search, line items (serviços & materiais), BRL subtotal, discount, markup %, and generate printable PDF view"
+      },
+      {
+        "path": "/app/frontend/src/pages/Estoque.tsx",
+        "description": "Materials catalog, stock level indicators, low stock flags, quick entrada/ajuste/alocação movement logs"
+      },
+      {
+        "path": "/app/frontend/src/pages/Financas.tsx",
+        "description": "Contas a Pagar & Receber lists with status pills (Pago, Pendente, Vencido), Cashflow projection, and Dízimo Configurator (10% toggle, base de cálculo bruto ou lucro líquido)"
+      },
+      {
+        "path": "/app/frontend/src/pages/Clientes.tsx",
+        "description": "Clients directory, 1-5 star quality rating, WhatsApp contact trigger, address, and historic jobs"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. LOCALE & FORMATTING: Keep the entire interface in Brazilian Portuguese (pt-BR). Use Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }) for all values (e.g., R$ 14.500,00). Use 'DD/MM/YYYY' for dates and 24h format for scheduling (e.g. 14:30).",
+    "2. MOBILE-FIRST ONE-HANDED USABILITY: Ensure on-site technicians can perform actions with gloved thumbs. Tap targets must be at least 48px high. Buttons and primary inputs must have generous padding (p-3 or p-4). Use big category chips instead of long dropdowns for field expenses.",
+    "3. QUICK ACTION BAR: The floating action button ('+ Gasto Rápido') and bottom bar must be omnipresent on mobile screens, opening lightweight bottom-sheet modals with pre-selected defaults (today's date, current active obra).",
+    "4. PHOTO WORKFLOW: The Obra photo gallery must allow filtering by stage ('Antes', 'Durante', 'Depois', 'Material', 'Ocorrência'). Provide a simulated camera snap with instant preview, tag selector, and timestamp.",
+    "5. DÍZIMO MODULE: Include a dedicated setting and dashboard widget for Tithe (Dízimo empresarial) with a toggle switch, percentage input (default 10%), calculation basis selector ('Faturamento Bruto' vs 'Lucro Líquido'), and monthly tithe calculated card.",
+    "6. SERVICE CALENDAR: The embedded calendar on the dashboard and Obras page must filter dynamically by Service Type (Construção Civil vs Instalação Elétrica), Status (Agendado, Em Execução, Concluído), and assigned technician.",
+    "7. PRINTABLE ORÇAMENTO: The quotation view must feature a professional printable layout button with header company info, client details, itemized table, total, payment terms (ex: 'Entrada 50% + 3x no boleto/PIX'), and signature line.",
+    "8. RELIABLE TESTING: Add data-testid attributes to all key elements (buttons, inputs, filters, metric cards, action items) using kebab-case convention.",
+    "9. SEED DATA: Populate backend seed with realistic Brazilian civil and electrical projects (e.g., 'Reforma Comercial Av. Paulista', 'Instalação Elétrica Trifásica Galpão Campinas', 'Pintura e Alvenaria Condomínio Jardins') with real-world line items, costs, and photos."
+  ]
+}

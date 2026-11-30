@@ -20,6 +20,18 @@ logger = logging.getLogger(__name__)
 INDEXES: dict[str, list[IndexModel]] = {
     "status_checks": [IndexModel([("timestamp", DESCENDING)], name="timestamp_desc")],
 }
+for _c in ["clients", "quotes", "jobs", "materials", "expenses", "payables", "receivables",
+           "photos", "job_materials", "movements", "tithe_allocations"]:
+    INDEXES[_c] = [IndexModel([("id", ASCENDING)], name="id", unique=True)]
+INDEXES["clients"].append(IndexModel([("name", ASCENDING)], name="name"))
+INDEXES["quotes"] += [IndexModel([("created_at", DESCENDING)], name="created"), IndexModel([("client_id", ASCENDING)], name="client")]
+INDEXES["jobs"] += [IndexModel([("start", ASCENDING)], name="start"), IndexModel([("client_id", ASCENDING)], name="client")]
+INDEXES["photos"].append(IndexModel([("job_id", ASCENDING), ("taken_at", DESCENDING)], name="job_taken"))
+INDEXES["job_materials"].append(IndexModel([("job_id", ASCENDING), ("material_id", ASCENDING)], name="job_mat"))
+INDEXES["movements"].append(IndexModel([("created_at", DESCENDING)], name="created"))
+INDEXES["expenses"].append(IndexModel([("date", DESCENDING)], name="date"))
+INDEXES["payables"].append(IndexModel([("due_date", ASCENDING)], name="due"))
+INDEXES["receivables"] += [IndexModel([("due_date", ASCENDING)], name="due"), IndexModel([("client_id", ASCENDING)], name="client")]
 
 
 async def ensure_indexes() -> None:
